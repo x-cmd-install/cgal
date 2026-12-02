@@ -42,28 +42,28 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v6.1.3` (2026-09-04)
+- **Latest**: `v6.3-beta1` (2026-09-04)
 - **Last commit**: 2026-12-01
 - **Assets in release**: 12
 
 ## Popularity
 
-- **Stars**: 6,150 · **Forks**: 1,643 · **Open issues**: 3,486 · **Contributors**: 222
+- **Stars**: 6,149 · **Forks**: 1,643 · **Open issues**: 3,486 · **Contributors**: 222
 
 ## Totals (cumulative)
 
-- **Releases**: 99 · **Merged PRs**: 5378 · **Open PRs**: 229 · **Closed issues**: 3000 · **Open issues**: 486 · **Commits**: 118729
+- **Releases**: 100 · **Merged PRs**: 5379 · **Open PRs**: 231 · **Closed issues**: 3000 · **Open issues**: 486 · **Commits**: 118729
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 0 | 62 | 39 | 7 | 4 | 305 |
-| last60d | 2026-10-02 | 0 | 108 | 83 | 16 | 13 | 702 |
-| 90d | 2026-09-02 | 2 | 150 | 92 | 25 | 18 | 1185 |
-| last180d | 2026-06-04 | 4 | 222 | 98 | 48 | 23 | 1809 |
-| 360d | 2025-12-06 | 7 | 401 | 136 | 84 | 46 | 3367 |
-| last720d | 2024-12-11 | 12 | 670 | 162 | 205 | 89 | 6734 |
+| 30d | 2026-11-02 | 1 | 59 | 41 | 6 | 4 | 305 |
+| last60d | 2026-10-03 | 1 | 108 | 85 | 15 | 13 | 702 |
+| 90d | 2026-09-03 | 3 | 150 | 94 | 25 | 18 | 1185 |
+| last180d | 2026-06-05 | 5 | 221 | 100 | 47 | 23 | 1809 |
+| 360d | 2025-12-07 | 8 | 402 | 138 | 84 | 46 | 3367 |
+| last720d | 2024-12-12 | 13 | 670 | 164 | 205 | 89 | 6722 |
 
 ## Release assets
 
@@ -82,25 +82,6 @@ Lowest-scoring checks:
 | [sha256sum.txt](https://github.com/CGAL/cgal/releases/download/v6.2.1/sha256sum.txt) | 1003 B | `other` |
 | [sha512sum.txt](https://github.com/CGAL/cgal/releases/download/v6.2.1/sha512sum.txt) | 1.7 KiB | `other` |
 
-## Distribution status
-
-Reported by **184** distros on [repology.org](https://repology.org/project/cgal). **36** are ✅ on the latest upstream release, **86** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `6.2.1` | ✅ latest |
-| Debian 14 | `6.2.1` | ✅ latest |
-| Debian 13 | `6.0.1` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `6.1.1` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `5.6` | ⚠️ outdated |
-| Arch | `6.2.1` | ✅ latest |
-| Homebrew | `6.2.1` | ✅ latest |
-| Fedora rawhide | `6.2.1` | ✅ latest |
-| Nix unstable | `6.2.1` | ✅ latest |
-| Void | `6.2.1` | ✅ latest |
-| Alpine edge | `6.0.1` | ⚠️ outdated |
-| openSUSE Tumbleweed | `6.2.1` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for cgal lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `cgal` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -110,4 +91,4 @@ Install metadata for cgal lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T13:57:07Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T19:52:37Z._
