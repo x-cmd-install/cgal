@@ -1,27 +1,152 @@
+- repo: xrepo
+  srcname: cgal
+  visiblename: cgal
+  version: 5.1.1
+  origversion: null
+  status: legacy
+  summary: CGAL is a software project that provides easy access to efficient and reliable geometric algorithms in the form of a C++ library.
+  licenses:
+    - LGPL-3.0
+  vulnerable: true
 - repo: conancenter
   srcname: cgal
   visiblename: cgal
-  version: "6.2"
+  version: 5.5.2
   origversion: null
   status: legacy
 - repo: conancenter
   srcname: cgal
   visiblename: cgal
-  version: 6.2.1
+  version: 5.5.3
   origversion: null
-  status: newest
-- repo: openbsd
+  status: legacy
+- repo: conancenter
+  srcname: cgal
+  visiblename: cgal
+  version: 5.5.5
+  origversion: null
+  status: legacy
+- repo: conancenter
+  srcname: cgal
+  visiblename: cgal
+  version: "5.6"
+  origversion: null
+  status: legacy
+- repo: fedora_rawhide
+  subrepo: development
+  srcname: CGAL
+  binnames:
+    - CGAL-devel
+    - CGAL-qt6-devel
+    - CGAL-demos-source
+  visiblename: CGAL
+  version: 6.3~beta1
+  origversion: 6.3~beta1-1.fc46
+  status: devel
+  summary: Computational Geometry Algorithms Library
+  licenses:
+    - LGPL-3.0-or-later AND GPL-3.0-or-later AND BSL-1.0
+  categories:
+    - Unspecified
+- repo: freebsd
   srcname: math/cgal
   binname: cgal
   visiblename: math/cgal
-  version: 6.1.1
-  origversion: 6.1.1v0
+  version: 5.6.2
+  origversion: 5.6.2_4
   status: outdated
-  summary: Computational Geometry Algorithms Library
+  summary: Computational geometry library
   maintainers:
-    - ports@openbsd.org
+    - wen@freebsd.org
   categories:
     - math
+- repo: haikuports_master
+  srcname: sci-mathematics/cgal
+  visiblename: sci-mathematics/cgal
+  version: "4.13"
+  origversion: null
+  status: outdated
+  categories:
+    - sci-mathematics
+- repo: gentoo
+  srcname: sci-mathematics/cgal
+  visiblename: sci-mathematics/cgal
+  version: "5.6"
+  origversion: null
+  status: legacy
+  summary: C++ library for geometric algorithms and data structures
+  maintainers:
+    - sci-mathematics@gentoo.org
+  licenses:
+    - LGPL-3
+    - GPL-3
+    - Boost-1.0
+  categories:
+    - sci-mathematics
+- repo: gentoo
+  srcname: sci-mathematics/cgal
+  visiblename: sci-mathematics/cgal
+  version: "6.1"
+  origversion: null
+  status: legacy
+  summary: C++ library for geometric algorithms and data structures
+  maintainers:
+    - sci-mathematics@gentoo.org
+  licenses:
+    - LGPL-3
+    - GPL-3
+    - Boost-1.0
+  categories:
+    - sci-mathematics
+- repo: gentoo
+  srcname: sci-mathematics/cgal
+  visiblename: sci-mathematics/cgal
+  version: "9999"
+  origversion: null
+  status: rolling
+  summary: C++ library for geometric algorithms and data structures
+  maintainers:
+    - sci-mathematics@gentoo.org
+  licenses:
+    - LGPL-3
+    - GPL-3
+    - Boost-1.0
+  categories:
+    - sci-mathematics
+- repo: gentoo
+  srcname: sci-mathematics/cgal
+  visiblename: sci-mathematics/cgal
+  version: 5.6.1
+  origversion: null
+  status: legacy
+  summary: C++ library for geometric algorithms and data structures
+  maintainers:
+    - sci-mathematics@gentoo.org
+  licenses:
+    - LGPL-3
+    - GPL-3
+    - Boost-1.0
+  categories:
+    - sci-mathematics
+- repo: homebrew
+  srcname: cgal
+  visiblename: cgal
+  version: 6.2.1
+  origversion: null
+  status: newest
+  summary: Computational Geometry Algorithms Library
+- repo: conancenter
+  srcname: cgal
+  visiblename: cgal
+  version: 5.6.1
+  origversion: null
+  status: legacy
+- repo: conancenter
+  srcname: cgal
+  visiblename: cgal
+  version: 5.6.2
+  origversion: null
+  status: legacy
 - repo: alpine_3_18
   subrepo: community
   srcname: cgal
@@ -204,6 +329,22 @@
     - marian.buschsieweke@posteo.net
   licenses:
     - GPL-3.0-or-later custom
+- repo: kali_rolling
+  subrepo: main
+  srcname: cgal
+  binnames:
+    - libcgal-dev
+    - libcgal-qt6-dev
+    - libcgal-demo
+    - libcgal-ipelets
+  visiblename: cgal
+  version: 6.2.1
+  origversion: 6.2.1-1
+  status: newest
+  maintainers:
+    - reichel@debian.org
+  categories:
+    - libs
 - repo: alpine_3_22
   subrepo: community
   srcname: cgal
@@ -334,6 +475,15 @@
     - marian.buschsieweke@posteo.net
   licenses:
     - GPL-3.0-or-later custom
+- repo: gobolinux
+  srcname: CGAL
+  visiblename: CGAL
+  version: "4.11"
+  origversion: null
+  status: outdated
+  summary: The Computational Geometry Algorithms Library
+  licenses:
+    - GNU General Public License version 3 or later.
 - repo: alt_p11
   srcname: cgal
   binnames:
@@ -391,19 +541,6 @@
     - GPL-3.0-or-later
     - LGPL-3.0-or-later
 - repo: aur
-  srcname: mingw-w64-cgal
-  binname: mingw-w64-cgal
-  visiblename: mingw-w64-cgal
-  version: 6.2.1
-  origversion: 6.2.1-1
-  status: newest
-  summary: Computational Geometry Algorithms Library (mingw-w64)
-  maintainers:
-    - xantares@aur
-  licenses:
-    - GPL-3.0-or-later
-    - LGPL-3.0-or-later
-- repo: aur
   srcname: cgal-git
   binname: cgal-git
   visiblename: cgal-git
@@ -428,6 +565,19 @@
     - foxcub@aur
   licenses:
     - GPL
+- repo: aur
+  srcname: mingw-w64-cgal
+  binname: mingw-w64-cgal
+  visiblename: mingw-w64-cgal
+  version: 6.2.1
+  origversion: 6.2.1-1
+  status: newest
+  summary: Computational Geometry Algorithms Library (mingw-w64)
+  maintainers:
+    - xantares@aur
+  licenses:
+    - GPL-3.0-or-later
+    - LGPL-3.0-or-later
 - repo: conancenter
   srcname: cgal
   visiblename: cgal
@@ -444,84 +594,6 @@
   srcname: cgal
   visiblename: cgal
   version: 5.5.1
-  origversion: null
-  status: legacy
-- repo: conancenter
-  srcname: cgal
-  visiblename: cgal
-  version: 5.5.2
-  origversion: null
-  status: legacy
-- repo: conancenter
-  srcname: cgal
-  visiblename: cgal
-  version: 5.5.3
-  origversion: null
-  status: legacy
-- repo: conancenter
-  srcname: cgal
-  visiblename: cgal
-  version: 5.5.5
-  origversion: null
-  status: legacy
-- repo: conancenter
-  srcname: cgal
-  visiblename: cgal
-  version: "5.6"
-  origversion: null
-  status: legacy
-- repo: conancenter
-  srcname: cgal
-  visiblename: cgal
-  version: 5.6.1
-  origversion: null
-  status: legacy
-- repo: conancenter
-  srcname: cgal
-  visiblename: cgal
-  version: 5.6.2
-  origversion: null
-  status: legacy
-- repo: conancenter
-  srcname: cgal
-  visiblename: cgal
-  version: 5.6.3
-  origversion: null
-  status: legacy
-- repo: conancenter
-  srcname: cgal
-  visiblename: cgal
-  version: "6.0"
-  origversion: null
-  status: legacy
-- repo: conancenter
-  srcname: cgal
-  visiblename: cgal
-  version: 6.0.1
-  origversion: null
-  status: legacy
-- repo: conancenter
-  srcname: cgal
-  visiblename: cgal
-  version: 6.0.2
-  origversion: null
-  status: legacy
-- repo: conancenter
-  srcname: cgal
-  visiblename: cgal
-  version: 6.0.3
-  origversion: null
-  status: legacy
-- repo: conancenter
-  srcname: cgal
-  visiblename: cgal
-  version: "6.1"
-  origversion: null
-  status: legacy
-- repo: conancenter
-  srcname: cgal
-  visiblename: cgal
-  version: 6.1.1
   origversion: null
   status: legacy
 - repo: debian_11
@@ -738,6 +810,22 @@
   categories:
     - Unspecified
 - repo: fedora_41
+  subrepo: updates
+  srcname: CGAL
+  binnames:
+    - CGAL-devel
+    - CGAL-qt5-devel
+    - CGAL-demos-source
+  visiblename: CGAL
+  version: 5.6.3
+  origversion: 5.6.3-1.fc41
+  status: outdated
+  summary: Computational Geometry Algorithms Library
+  licenses:
+    - LGPL-3.0-or-later AND GPL-3.0-or-later AND BSL-1.0
+  categories:
+    - Unspecified
+- repo: fedora_41
   subrepo: release
   srcname: CGAL
   binnames:
@@ -753,16 +841,16 @@
     - LGPLv3+ and GPLv3+ and Boost
   categories:
     - Unspecified
-- repo: fedora_41
+- repo: fedora_42
   subrepo: updates
   srcname: CGAL
   binnames:
     - CGAL-devel
-    - CGAL-qt5-devel
+    - CGAL-qt6-devel
     - CGAL-demos-source
   visiblename: CGAL
-  version: 5.6.3
-  origversion: 5.6.3-1.fc41
+  version: 6.0.3
+  origversion: 6.0.3-1.fc42
   status: outdated
   summary: Computational Geometry Algorithms Library
   licenses:
@@ -785,22 +873,6 @@
     - LGPL-3.0-or-later AND GPL-3.0-or-later AND BSL-1.0
   categories:
     - Unspecified
-- repo: fedora_42
-  subrepo: updates
-  srcname: CGAL
-  binnames:
-    - CGAL-devel
-    - CGAL-qt6-devel
-    - CGAL-demos-source
-  visiblename: CGAL
-  version: 6.0.3
-  origversion: 6.0.3-1.fc42
-  status: outdated
-  summary: Computational Geometry Algorithms Library
-  licenses:
-    - LGPL-3.0-or-later AND GPL-3.0-or-later AND BSL-1.0
-  categories:
-    - Unspecified
 - repo: fedora_43
   subrepo: release
   srcname: CGAL
@@ -817,6 +889,36 @@
     - LGPL-3.0-or-later AND GPL-3.0-or-later AND BSL-1.0
   categories:
     - Unspecified
+- repo: conancenter
+  srcname: cgal
+  visiblename: cgal
+  version: 5.6.3
+  origversion: null
+  status: legacy
+- repo: conancenter
+  srcname: cgal
+  visiblename: cgal
+  version: "6.0"
+  origversion: null
+  status: legacy
+- repo: conancenter
+  srcname: cgal
+  visiblename: cgal
+  version: 6.0.1
+  origversion: null
+  status: legacy
+- repo: conancenter
+  srcname: cgal
+  visiblename: cgal
+  version: 6.0.2
+  origversion: null
+  status: legacy
+- repo: conancenter
+  srcname: cgal
+  visiblename: cgal
+  version: 6.0.3
+  origversion: null
+  status: legacy
 - repo: fedora_43
   subrepo: updates
   srcname: CGAL
@@ -849,6 +951,18 @@
     - LGPL-3.0-or-later AND GPL-3.0-or-later AND BSL-1.0
   categories:
     - Unspecified
+- repo: conancenter
+  srcname: cgal
+  visiblename: cgal
+  version: "6.1"
+  origversion: null
+  status: legacy
+- repo: conancenter
+  srcname: cgal
+  visiblename: cgal
+  version: 6.1.1
+  origversion: null
+  status: legacy
 - repo: fedora_44
   subrepo: updates
   srcname: CGAL
@@ -865,6 +979,18 @@
     - LGPL-3.0-or-later AND GPL-3.0-or-later AND BSL-1.0
   categories:
     - Unspecified
+- repo: conancenter
+  srcname: cgal
+  visiblename: cgal
+  version: "6.2"
+  origversion: null
+  status: legacy
+- repo: conancenter
+  srcname: cgal
+  visiblename: cgal
+  version: 6.2.1
+  origversion: null
+  status: newest
 - repo: fedora_45
   subrepo: release
   srcname: CGAL
@@ -881,115 +1007,6 @@
     - LGPL-3.0-or-later AND GPL-3.0-or-later AND BSL-1.0
   categories:
     - Unspecified
-- repo: fedora_rawhide
-  subrepo: development
-  srcname: CGAL
-  binnames:
-    - CGAL-devel
-    - CGAL-qt6-devel
-    - CGAL-demos-source
-  visiblename: CGAL
-  version: 6.2.1
-  origversion: 6.2.1-1.fc46
-  status: newest
-  summary: Computational Geometry Algorithms Library
-  licenses:
-    - LGPL-3.0-or-later AND GPL-3.0-or-later AND BSL-1.0
-  categories:
-    - Unspecified
-- repo: freebsd
-  srcname: math/cgal
-  binname: cgal
-  visiblename: math/cgal
-  version: 5.6.2
-  origversion: 5.6.2_4
-  status: outdated
-  summary: Computational geometry library
-  maintainers:
-    - wen@freebsd.org
-  categories:
-    - math
-- repo: gobolinux
-  srcname: CGAL
-  visiblename: CGAL
-  version: "4.11"
-  origversion: null
-  status: outdated
-  summary: The Computational Geometry Algorithms Library
-  licenses:
-    - GNU General Public License version 3 or later.
-- repo: gentoo
-  srcname: sci-mathematics/cgal
-  visiblename: sci-mathematics/cgal
-  version: 5.6.1
-  origversion: null
-  status: legacy
-  summary: C++ library for geometric algorithms and data structures
-  maintainers:
-    - sci-mathematics@gentoo.org
-  licenses:
-    - LGPL-3
-    - GPL-3
-    - Boost-1.0
-  categories:
-    - sci-mathematics
-- repo: pkgsrc_2026_2
-  srcname: math/cgal
-  binname: cgal
-  visiblename: math/cgal
-  version: 5.6.2
-  origversion: 5.6.2nb7
-  status: outdated
-  summary: Computational Geometry Algorithms Library
-  maintainers:
-    - reinoud@netbsd.org
-  categories:
-    - math
-- repo: gentoo
-  srcname: sci-mathematics/cgal
-  visiblename: sci-mathematics/cgal
-  version: "5.6"
-  origversion: null
-  status: legacy
-  summary: C++ library for geometric algorithms and data structures
-  maintainers:
-    - sci-mathematics@gentoo.org
-  licenses:
-    - LGPL-3
-    - GPL-3
-    - Boost-1.0
-  categories:
-    - sci-mathematics
-- repo: gentoo
-  srcname: sci-mathematics/cgal
-  visiblename: sci-mathematics/cgal
-  version: "6.1"
-  origversion: null
-  status: legacy
-  summary: C++ library for geometric algorithms and data structures
-  maintainers:
-    - sci-mathematics@gentoo.org
-  licenses:
-    - LGPL-3
-    - GPL-3
-    - Boost-1.0
-  categories:
-    - sci-mathematics
-- repo: gentoo
-  srcname: sci-mathematics/cgal
-  visiblename: sci-mathematics/cgal
-  version: "9999"
-  origversion: null
-  status: rolling
-  summary: C++ library for geometric algorithms and data structures
-  maintainers:
-    - sci-mathematics@gentoo.org
-  licenses:
-    - LGPL-3
-    - GPL-3
-    - Boost-1.0
-  categories:
-    - sci-mathematics
 - repo: gentoo
   srcname: sci-mathematics/cgal
   visiblename: sci-mathematics/cgal
@@ -1050,14 +1067,6 @@
     - Boost-1.0
   categories:
     - sci-mathematics
-- repo: gnuguix
-  srcname: cgal
-  binname: cgal
-  visiblename: cgal
-  version: "6.2"
-  origversion: null
-  status: outdated
-  summary: Computational geometry algorithms library
 - repo: gnuguix
   srcname: cgal
   binname: cgal
@@ -1066,37 +1075,14 @@
   origversion: null
   status: legacy
   summary: Computational geometry algorithms library
-- repo: haikuports_master
-  srcname: sci-mathematics/cgal
-  visiblename: sci-mathematics/cgal
-  version: "4.13"
+- repo: gnuguix
+  srcname: cgal
+  binname: cgal
+  visiblename: cgal
+  version: "6.2"
   origversion: null
   status: outdated
-  categories:
-    - sci-mathematics
-- repo: homebrew
-  srcname: cgal
-  visiblename: cgal
-  version: 6.2.1
-  origversion: null
-  status: newest
-  summary: Computational Geometry Algorithms Library
-- repo: kali_rolling
-  subrepo: main
-  srcname: cgal
-  binnames:
-    - libcgal-dev
-    - libcgal-qt6-dev
-    - libcgal-demo
-    - libcgal-ipelets
-  visiblename: cgal
-  version: 6.2.1
-  origversion: 6.2.1-1
-  status: newest
-  maintainers:
-    - reichel@debian.org
-  categories:
-    - libs
+  summary: Computational geometry algorithms library
 - repo: liguros_stable
   srcname: sci-mathematics/cgal
   visiblename: sci-mathematics/cgal
@@ -1202,16 +1188,6 @@
     - Boost-1.0
   categories:
     - sci-mathematics
-- repo: msys2_clang64
-  srcname: mingw-w64-cgal
-  binname: mingw-w64-clang-x86_64-cgal
-  visiblename: mingw-w64-clang-x86_64-cgal
-  version: 6.2.1
-  origversion: 6.2.1-1
-  status: newest
-  summary: Computational Geometry Algorithms Library (mingw-w64)
-  licenses:
-    - spdx:CC0-1.0 AND BSL-1.0 AND MIT AND LGPL-3.0-or-later AND GPL-3.0-or-later
 - repo: liguros_develop
   srcname: sci-mathematics/cgal
   visiblename: sci-mathematics/cgal
@@ -1288,12 +1264,12 @@
   categories:
     - sci-mathematics
 - repo: macports
-  srcname: gis/cgal5
-  binname: cgal5
-  visiblename: cgal5
-  version: 5.6.3
+  srcname: gis/cgal4
+  binname: cgal4
+  visiblename: cgal4
+  version: 4.14.3
   origversion: null
-  status: outdated
+  status: legacy
   summary: Computational Geometry Algorithm Library
   maintainers:
     - vince@macports
@@ -1304,12 +1280,12 @@
   categories:
     - gis
 - repo: macports
-  srcname: gis/cgal4
-  binname: cgal4
-  visiblename: cgal4
-  version: 4.14.3
+  srcname: gis/cgal5
+  binname: cgal5
+  visiblename: cgal5
+  version: 5.6.3
   origversion: null
-  status: legacy
+  status: outdated
   summary: Computational Geometry Algorithm Library
   maintainers:
     - vince@macports
@@ -1385,21 +1361,20 @@
   licenses:
     - GPL-3.0-or-later
     - LGPL-3.0-or-later
-- repo: msys2_clangarm64
+- repo: msys2_clang64
   srcname: mingw-w64-cgal
-  binname: mingw-w64-clang-aarch64-cgal
-  visiblename: mingw-w64-clang-aarch64-cgal
+  binname: mingw-w64-clang-x86_64-cgal
+  visiblename: mingw-w64-clang-x86_64-cgal
   version: 6.2.1
   origversion: 6.2.1-1
   status: newest
   summary: Computational Geometry Algorithms Library (mingw-w64)
   licenses:
     - spdx:CC0-1.0 AND BSL-1.0 AND MIT AND LGPL-3.0-or-later AND GPL-3.0-or-later
-- repo: msys2_mingw
-  subrepo: x86_64
+- repo: msys2_clangarm64
   srcname: mingw-w64-cgal
-  binname: mingw-w64-x86_64-cgal
-  visiblename: mingw-w64-x86_64-cgal
+  binname: mingw-w64-clang-aarch64-cgal
+  visiblename: mingw-w64-clang-aarch64-cgal
   version: 6.2.1
   origversion: 6.2.1-1
   status: newest
@@ -1528,6 +1503,31 @@
   licenses:
     - GPL-3.0-or-later
     - LGPL-3.0-or-later
+- repo: nix_stable_26_11
+  srcname: cgal
+  visiblename: cgal
+  version: 6.2.1
+  origversion: null
+  status: newest
+  summary: Computational Geometry Algorithms Library
+  maintainers:
+    - 7c6f434c@mail.ru
+    - ravi@ylan.nl
+  licenses:
+    - GPL-3.0-or-later
+    - LGPL-3.0-or-later
+- repo: nix_stable_26_11
+  srcname: cgal_5
+  visiblename: cgal
+  version: 5.6.3
+  origversion: null
+  status: legacy
+  summary: Computational Geometry Algorithms Library
+  maintainers:
+    - 7c6f434c@mail.ru
+  licenses:
+    - GPL-3.0-or-later
+    - LGPL-3.0-or-later
 - repo: nix_unstable
   srcname: cgal
   visiblename: cgal
@@ -1553,6 +1553,18 @@
   licenses:
     - GPL-3.0-or-later
     - LGPL-3.0-or-later
+- repo: openbsd
+  srcname: math/cgal
+  binname: cgal
+  visiblename: math/cgal
+  version: 6.1.1
+  origversion: 6.1.1v0
+  status: outdated
+  summary: Computational Geometry Algorithms Library
+  maintainers:
+    - ports@openbsd.org
+  categories:
+    - math
 - repo: openmandriva_6_0
   subrepo: main/release
   srcname: cgal
@@ -1729,18 +1741,6 @@
     - GPL-3.0-or-later AND LGPL-3.0-or-later
   categories:
     - Productivity/Graphics/CAD
-- repo: parabola
-  subrepo: extra
-  srcname: cgal
-  binname: cgal
-  visiblename: cgal
-  version: 6.2.1
-  origversion: 6.2.1-1
-  status: newest
-  summary: Computational Geometry Algorithms Library
-  licenses:
-    - GPL-3.0-or-later
-    - LGPL-3.0-or-later
 - repo: pardus_21
   subrepo: main
   srcname: cgal
@@ -1798,6 +1798,18 @@
   summary: Computational Geometry Algorithms Library
   categories:
     - System/Libraries
+- repo: pkgsrc_2026_2
+  srcname: math/cgal
+  binname: cgal
+  visiblename: math/cgal
+  version: 5.6.2
+  origversion: 5.6.2nb7
+  status: outdated
+  summary: Computational Geometry Algorithms Library
+  maintainers:
+    - reinoud@netbsd.org
+  categories:
+    - math
 - repo: pkgsrc_2026_3
   srcname: math/cgal
   binname: cgal
@@ -1995,6 +2007,82 @@
     - emmanueln@gmail.com
   categories:
     - libraries
+- repo: slitaz_i486
+  srcname: cgal
+  binname: cgal
+  visiblename: cgal
+  version: "4.9"
+  origversion: null
+  status: outdated
+  summary: Computational Geometry Algorithms Library.
+  maintainers:
+    - pascal.bellard@slitaz.org
+  licenses:
+    - GPL3
+    - LGPL3
+  categories:
+    - misc
+- repo: slitaz_i486
+  srcname: cgal
+  binname: cgal-dev
+  visiblename: cgal-dev
+  version: "4.9"
+  origversion: null
+  status: outdated
+  summary: Computational Geometry Algorithms Library. (development files)
+  maintainers:
+    - pascal.bellard@slitaz.org
+  licenses:
+    - GPL3
+    - LGPL3
+  categories:
+    - development
+- repo: ubuntu_25_04
+  subrepo: plucky/universe
+  srcname: cgal
+  binnames:
+    - libcgal-dev
+    - libcgal-qt6-dev
+    - libcgal-demo
+    - libcgal-ipelets
+  visiblename: cgal
+  version: 6.0.1
+  origversion: 6.0.1-1
+  status: outdated
+  maintainers:
+    - reichel@debian.org
+  categories:
+    - universe/libs
+- repo: slitaz_x86_64
+  srcname: cgal
+  binname: cgal
+  visiblename: cgal
+  version: "4.9"
+  origversion: null
+  status: outdated
+  summary: Computational Geometry Algorithms Library.
+  maintainers:
+    - pascal.bellard@slitaz.org
+  licenses:
+    - GPL3
+    - LGPL3
+  categories:
+    - misc
+- repo: slitaz_x86_64
+  srcname: cgal
+  binname: cgal-dev
+  visiblename: cgal-dev
+  version: "4.9"
+  origversion: null
+  status: outdated
+  summary: Computational Geometry Algorithms Library. (development files)
+  maintainers:
+    - pascal.bellard@slitaz.org
+  licenses:
+    - GPL3
+    - LGPL3
+  categories:
+    - development
 - repo: solus
   srcname: CGAL
   binname: CGAL
@@ -2012,22 +2100,6 @@
     - MIT
   categories:
     - programming.library
-- repo: ubuntu_27_04
-  subrepo: tenacious/universe
-  srcname: cgal
-  binnames:
-    - libcgal-dev
-    - libcgal-qt6-dev
-    - libcgal-demo
-    - libcgal-ipelets
-  visiblename: cgal
-  version: 6.2.1
-  origversion: 6.2.1-1
-  status: newest
-  maintainers:
-    - reichel@debian.org
-  categories:
-    - universe/libs
 - repo: solus
   srcname: CGAL
   binname: CGAL-devel
@@ -2178,22 +2250,6 @@
     - ubuntu-devel-discuss@lists.ubuntu.com
   categories:
     - universe/libs
-- repo: ubuntu_25_04
-  subrepo: plucky/universe
-  srcname: cgal
-  binnames:
-    - libcgal-dev
-    - libcgal-qt6-dev
-    - libcgal-demo
-    - libcgal-ipelets
-  visiblename: cgal
-  version: 6.0.1
-  origversion: 6.0.1-1
-  status: outdated
-  maintainers:
-    - reichel@debian.org
-  categories:
-    - universe/libs
 - repo: ubuntu_25_10
   subrepo: questing/universe
   srcname: cgal
@@ -2238,6 +2294,22 @@
   version: "6.2"
   origversion: 6.2-2
   status: outdated
+  maintainers:
+    - reichel@debian.org
+  categories:
+    - universe/libs
+- repo: ubuntu_27_04
+  subrepo: tenacious/universe
+  srcname: cgal
+  binnames:
+    - libcgal-dev
+    - libcgal-qt6-dev
+    - libcgal-demo
+    - libcgal-ipelets
+  visiblename: cgal
+  version: 6.2.1
+  origversion: 6.2.1-1
+  status: newest
   maintainers:
     - reichel@debian.org
   categories:
@@ -2373,13 +2445,3 @@
   summary: Computational Geometry Algorithms Library
   categories:
     - Devel
-- repo: xrepo
-  srcname: cgal
-  visiblename: cgal
-  version: 5.1.1
-  origversion: null
-  status: legacy
-  summary: CGAL is a software project that provides easy access to efficient and reliable geometric algorithms in the form of a C++ library.
-  licenses:
-    - LGPL-3.0
-  vulnerable: true
