@@ -26,12 +26,12 @@ Total: **2,137,508** lines of code across **9275** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **5.8 / 10**
+Overall score: **6.3 / 10**
 
 Lowest-scoring checks:
 
+- **Code-Review** (2/10) — Found 5/20 approved changesets -- score normalized to 2
 - **Packaging** (-1/10) — packaging workflow not detected
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 
 ## Source
@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 6,155 · **Forks**: 1,647 · **Open issues**: 3,490 · **Contributors**: 224
+- **Stars**: 6,155 · **Forks**: 1,648 · **Open issues**: 3,490 · **Contributors**: 224
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 1 | 57 | 43 | 8 | 6 | 287 |
-| last60d | 2026-10-07 | 1 | 112 | 86 | 18 | 12 | 703 |
-| 90d | 2026-09-07 | 1 | 153 | 96 | 29 | 18 | 1160 |
-| last180d | 2026-06-09 | 5 | 227 | 100 | 49 | 23 | 1861 |
-| 360d | 2025-12-11 | 8 | 403 | 138 | 88 | 44 | 3400 |
-| last720d | 2024-12-16 | 13 | 675 | 165 | 208 | 89 | 6784 |
+| 30d | 2026-11-07 | 1 | 57 | 43 | 8 | 6 | 287 |
+| last60d | 2026-10-08 | 1 | 107 | 85 | 17 | 11 | 703 |
+| 90d | 2026-09-08 | 1 | 152 | 96 | 28 | 18 | 1160 |
+| last180d | 2026-06-10 | 5 | 227 | 100 | 49 | 23 | 1861 |
+| 360d | 2025-12-12 | 8 | 403 | 138 | 88 | 44 | 3400 |
+| last720d | 2024-12-17 | 13 | 673 | 165 | 206 | 87 | 6772 |
 
 ## Release assets
 
@@ -91,4 +91,4 @@ Install metadata for cgal lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T05:32:10Z._
+_Snapshot: `data/card/261207.yml` · 2026-12-07T05:55:16Z._

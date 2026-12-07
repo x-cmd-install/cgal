@@ -26,12 +26,12 @@ x install cgal
 
 ## OpenSSF Scorecard 评分
 
-总评分: **5.8 / 10**
+总评分: **6.3 / 10**
 
 评分最低的几项:
 
+- **Code-Review** (2/10) — Found 5/20 approved changesets -- score normalized to 2
 - **Packaging** (-1/10) — packaging workflow not detected
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 
 ## 源代码
@@ -48,7 +48,7 @@ x install cgal
 
 ## 流行度
 
-- **Star**: 6,155 · **Fork**: 1,647 · **开放 issue**: 3,490 · **贡献者**: 224
+- **Star**: 6,155 · **Fork**: 1,648 · **开放 issue**: 3,490 · **贡献者**: 224
 
 ## 累计统计
 
@@ -58,12 +58,12 @@ x install cgal
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 1 | 57 | 43 | 8 | 6 | 287 |
-| last60d | 2026-10-07 | 1 | 112 | 86 | 18 | 12 | 703 |
-| 90d | 2026-09-07 | 1 | 153 | 96 | 29 | 18 | 1160 |
-| last180d | 2026-06-09 | 5 | 227 | 100 | 49 | 23 | 1861 |
-| 360d | 2025-12-11 | 8 | 403 | 138 | 88 | 44 | 3400 |
-| last720d | 2024-12-16 | 13 | 675 | 165 | 208 | 89 | 6784 |
+| 30d | 2026-11-07 | 1 | 57 | 43 | 8 | 6 | 287 |
+| last60d | 2026-10-08 | 1 | 107 | 85 | 17 | 11 | 703 |
+| 90d | 2026-09-08 | 1 | 152 | 96 | 28 | 18 | 1160 |
+| last180d | 2026-06-10 | 5 | 227 | 100 | 49 | 23 | 1861 |
+| 360d | 2025-12-12 | 8 | 403 | 138 | 88 | 44 | 3400 |
+| last720d | 2024-12-17 | 13 | 673 | 165 | 206 | 87 | 6772 |
 
 ## Release 资产
 
@@ -91,4 +91,4 @@ cgal 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261206.yml` · 2026-12-06T05:32:11Z._
+_数据快照: `data/card/261207.yml` · 2026-12-07T05:55:18Z._
