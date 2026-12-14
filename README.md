@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 6,160 · **Forks**: 1,658 · **Open issues**: 3,495 · **Contributors**: 225
+- **Stars**: 6,161 · **Forks**: 1,661 · **Open issues**: 3,496 · **Contributors**: 225
 
 ## Totals (cumulative)
 
-- **Releases**: 101 · **Merged PRs**: 5403 · **Open PRs**: 242 · **Closed issues**: 3007 · **Open issues**: 488 · **Commits**: 118922
+- **Releases**: 101 · **Merged PRs**: 5403 · **Open PRs**: 246 · **Closed issues**: 3007 · **Open issues**: 489 · **Commits**: 118922
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 2 | 53 | 51 | 8 | 10 | 247 |
-| last60d | 2026-10-14 | 2 | 117 | 87 | 18 | 14 | 686 |
-| 90d | 2026-09-14 | 2 | 155 | 107 | 27 | 19 | 1140 |
-| last180d | 2026-06-16 | 4 | 237 | 111 | 49 | 25 | 1932 |
-| 360d | 2025-12-18 | 9 | 412 | 147 | 89 | 46 | 3428 |
-| last720d | 2024-12-23 | 14 | 686 | 175 | 207 | 90 | 6782 |
+| 30d | 2026-11-14 | 2 | 50 | 54 | 7 | 11 | 247 |
+| last60d | 2026-10-15 | 2 | 114 | 90 | 18 | 15 | 686 |
+| 90d | 2026-09-15 | 2 | 154 | 111 | 26 | 20 | 1140 |
+| last180d | 2026-06-17 | 4 | 236 | 115 | 49 | 26 | 1932 |
+| 360d | 2025-12-19 | 9 | 411 | 151 | 89 | 47 | 3428 |
+| last720d | 2024-12-24 | 14 | 686 | 179 | 207 | 91 | 6772 |
 
 ## Release assets
 
@@ -91,4 +91,4 @@ Install metadata for cgal lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T11:24:21Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T12:09:20Z._
