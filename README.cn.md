@@ -48,22 +48,22 @@ x install cgal
 
 ## 流行度
 
-- **Star**: 6,162 · **Fork**: 1,662 · **开放 issue**: 3,497 · **贡献者**: 225
+- **Star**: 6,163 · **Fork**: 1,662 · **开放 issue**: 3,497 · **贡献者**: 225
 
 ## 累计统计
 
-- **发布数**: 101 · **已合并 PR**: 5403 · **开放 PR**: 252 · **已关闭 issue**: 3007 · **开放 issue**: 490 · **提交数**: 118922
+- **发布数**: 101 · **已合并 PR**: 5403 · **开放 PR**: 253 · **已关闭 issue**: 3007 · **开放 issue**: 490 · **提交数**: 118922
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 2 | 49 | 60 | 6 | 12 | 247 |
-| last60d | 2026-10-16 | 2 | 110 | 81 | 18 | 16 | 686 |
-| 90d | 2026-09-16 | 2 | 153 | 117 | 26 | 20 | 1140 |
-| last180d | 2026-06-18 | 4 | 235 | 121 | 47 | 27 | 1932 |
-| 360d | 2025-12-20 | 9 | 411 | 157 | 88 | 48 | 3428 |
-| last720d | 2024-12-25 | 14 | 684 | 185 | 206 | 92 | 6772 |
+| 30d | 2026-11-16 | 2 | 47 | 60 | 6 | 12 | 247 |
+| last60d | 2026-10-17 | 2 | 109 | 81 | 18 | 16 | 686 |
+| 90d | 2026-09-17 | 2 | 152 | 118 | 25 | 20 | 1140 |
+| last180d | 2026-06-19 | 4 | 234 | 122 | 47 | 27 | 1932 |
+| 360d | 2025-12-21 | 9 | 411 | 158 | 88 | 48 | 3428 |
+| last720d | 2024-12-26 | 14 | 684 | 186 | 206 | 92 | 6770 |
 
 ## Release 资产
 
@@ -82,25 +82,6 @@ x install cgal
 | [sha256sum.txt](https://github.com/CGAL/cgal/releases/download/v6.2.1/sha256sum.txt) | 1003 B | `other` |
 | [sha512sum.txt](https://github.com/CGAL/cgal/releases/download/v6.2.1/sha512sum.txt) | 1.7 KiB | `other` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/cgal) 上共有 **191** 个发行版报告此项目。**34** 个 ✅ 已是最新上游版本，**93** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Debian unstable | `6.2.1` | ✅ latest |
-| Debian 14 | `6.2.1` | ✅ latest |
-| Debian 13 | `6.0.1` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `6.1.1` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `5.6` | ⚠️ outdated |
-| Arch | `6.2.1` | ✅ latest |
-| Homebrew | `6.2.1` | ✅ latest |
-| Fedora rawhide | `6.3~beta1` | devel |
-| Nix unstable | `6.2.1` | ✅ latest |
-| Void | `6.2.1` | ✅ latest |
-| Alpine edge | `6.0.1` | ⚠️ outdated |
-| openSUSE Tumbleweed | `6.2.1` | ✅ latest |
-
 ## 改进这些数据
 
 cgal 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `cgal` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -110,4 +91,4 @@ cgal 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261215.yml` · 2026-12-15T18:05:04Z._
+_数据快照: `data/card/261216.yml` · 2026-12-16T10:59:44Z._
