@@ -26,13 +26,13 @@ Total: **2,139,382** lines of code across **9286** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **6.3 / 10**
+Overall score: **6.8 / 10**
 
 Lowest-scoring checks:
 
-- **Code-Review** (2/10) — Found 5/20 approved changesets -- score normalized to 2
 - **Packaging** (-1/10) — packaging workflow not detected
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
+- **Security-Policy** (0/10) — security policy file not detected
 
 ## Source
 
@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 6,167 · **Forks**: 1,669 · **Open issues**: 3,499 · **Contributors**: 228
+- **Stars**: 6,168 · **Forks**: 1,672 · **Open issues**: 3,499 · **Contributors**: 228
 
 ## Totals (cumulative)
 
-- **Releases**: 101 · **Merged PRs**: 5422 · **Open PRs**: 245 · **Closed issues**: 3012 · **Open issues**: 487 · **Commits**: 119022
+- **Releases**: 101 · **Merged PRs**: 5422 · **Open PRs**: 248 · **Closed issues**: 3012 · **Open issues**: 487 · **Commits**: 119022
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 2 | 53 | 54 | 9 | 10 | 242 |
-| last60d | 2026-10-21 | 2 | 115 | 75 | 18 | 12 | 700 |
-| 90d | 2026-09-21 | 2 | 169 | 111 | 28 | 18 | 1173 |
-| last180d | 2026-06-23 | 4 | 248 | 116 | 52 | 24 | 2008 |
-| 360d | 2025-12-25 | 9 | 426 | 151 | 93 | 43 | 3503 |
-| last720d | 2024-12-30 | 14 | 703 | 179 | 211 | 89 | 6850 |
+| 30d | 2026-11-21 | 2 | 53 | 52 | 9 | 10 | 242 |
+| last60d | 2026-10-22 | 2 | 113 | 76 | 16 | 11 | 700 |
+| 90d | 2026-09-22 | 2 | 166 | 114 | 26 | 18 | 1173 |
+| last180d | 2026-06-24 | 4 | 246 | 119 | 52 | 24 | 2008 |
+| 360d | 2025-12-26 | 9 | 426 | 154 | 93 | 43 | 3503 |
+| last720d | 2024-12-31 | 14 | 703 | 182 | 211 | 89 | 6850 |
 
 ## Release assets
 
@@ -91,4 +91,4 @@ Install metadata for cgal lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T03:24:52Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T03:45:48Z._
