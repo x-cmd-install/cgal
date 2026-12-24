@@ -14,15 +14,15 @@ x install cgal
 
 ## Code insight
 
-Total: **2,139,382** lines of code across **9286** files in the top 5 languages.
+Total: **2,140,291** lines of code across **9292** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| CHeader | 1,013,928 | 374,635 | 242,560 | 6021 |
+| CHeader | 1,013,828 | 374,647 | 242,496 | 6020 |
 | Json | 362,624 | 0 | 0 | 1 |
-| Cpp | 339,854 | 31,339 | 71,206 | 2985 |
+| Cpp | 340,745 | 31,420 | 71,346 | 2991 |
 | Glsl | 153,964 | 32 | 232 | 72 |
-| Svg | 111,730 | 7,973 | 77 | 207 |
+| Svg | 111,842 | 7,973 | 77 | 208 |
 
 ## OpenSSF Scorecard
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v6.1.4` (2026-12-08)
-- **Last commit**: 2026-12-18
+- **Last commit**: 2026-12-23
 - **Assets in release**: 12
 
 ## Popularity
 
-- **Stars**: 6,169 · **Forks**: 1,675 · **Open issues**: 3,502 · **Contributors**: 228
+- **Stars**: 6,168 · **Forks**: 1,674 · **Open issues**: 3,503 · **Contributors**: 230
 
 ## Totals (cumulative)
 
-- **Releases**: 101 · **Merged PRs**: 5423 · **Open PRs**: 256 · **Closed issues**: 3014 · **Open issues**: 488 · **Commits**: 119022
+- **Releases**: 101 · **Merged PRs**: 5438 · **Open PRs**: 245 · **Closed issues**: 3017 · **Open issues**: 486 · **Commits**: 119099
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 2 | 48 | 55 | 9 | 11 | 242 |
-| last60d | 2026-10-24 | 2 | 112 | 83 | 15 | 13 | 700 |
-| 90d | 2026-09-24 | 2 | 167 | 119 | 27 | 19 | 1173 |
-| last180d | 2026-06-26 | 4 | 246 | 127 | 53 | 26 | 2008 |
-| 360d | 2025-12-28 | 9 | 427 | 162 | 94 | 45 | 3503 |
-| last720d | 2025-01-02 | 14 | 704 | 190 | 212 | 91 | 6849 |
+| 30d | 2026-11-24 | 2 | 52 | 50 | 11 | 10 | 290 |
+| last60d | 2026-10-25 | 2 | 126 | 73 | 17 | 12 | 776 |
+| 90d | 2026-09-25 | 2 | 182 | 108 | 29 | 18 | 1251 |
+| last180d | 2026-06-27 | 4 | 261 | 116 | 56 | 24 | 2086 |
+| 360d | 2025-12-29 | 9 | 440 | 151 | 97 | 43 | 3581 |
+| last720d | 2025-01-03 | 14 | 719 | 178 | 215 | 89 | 6921 |
 
 ## Release assets
 
@@ -91,4 +91,4 @@ Install metadata for cgal lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T04:35:45Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T04:42:02Z._
