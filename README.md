@@ -14,19 +14,19 @@ x install cgal
 
 ## Code insight
 
-Total: **2,140,291** lines of code across **9292** files in the top 5 languages.
+Total: **2,139,958** lines of code across **9293** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| CHeader | 1,013,828 | 374,647 | 242,496 | 6020 |
+| CHeader | 1,012,056 | 374,190 | 241,804 | 6015 |
 | Json | 362,624 | 0 | 0 | 1 |
-| Cpp | 340,745 | 31,420 | 71,346 | 2991 |
+| Cpp | 340,686 | 31,299 | 71,064 | 2997 |
 | Glsl | 153,964 | 32 | 232 | 72 |
 | Svg | 111,842 | 7,973 | 77 | 208 |
 
 ## OpenSSF Scorecard
 
-Overall score: **6.8 / 10**
+Overall score: **6.7 / 10**
 
 Lowest-scoring checks:
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v6.1.4` (2026-12-08)
-- **Last commit**: 2026-12-23
+- **Last commit**: 2026-12-28
 - **Assets in release**: 12
 
 ## Popularity
 
-- **Stars**: 6,170 · **Forks**: 1,683 · **Open issues**: 3,504 · **Contributors**: 230
+- **Stars**: 6,174 · **Forks**: 1,687 · **Open issues**: 3,505 · **Contributors**: 231
 
 ## Totals (cumulative)
 
-- **Releases**: 101 · **Merged PRs**: 5438 · **Open PRs**: 250 · **Closed issues**: 3018 · **Open issues**: 486 · **Commits**: 119099
+- **Releases**: 101 · **Merged PRs**: 5457 · **Open PRs**: 237 · **Closed issues**: 3021 · **Open issues**: 484 · **Commits**: 119244
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 2 | 43 | 50 | 10 | 9 | 210 |
-| last60d | 2026-10-29 | 2 | 117 | 75 | 17 | 13 | 681 |
-| 90d | 2026-09-29 | 2 | 179 | 112 | 29 | 19 | 1114 |
-| last180d | 2026-07-01 | 4 | 258 | 121 | 55 | 25 | 2049 |
-| 360d | 2026-01-02 | 9 | 435 | 155 | 97 | 44 | 3536 |
-| last720d | 2025-01-07 | 14 | 718 | 182 | 215 | 90 | 6909 |
+| 30d | 2026-11-29 | 2 | 53 | 45 | 9 | 10 | 284 |
+| last60d | 2026-10-30 | 2 | 129 | 64 | 18 | 13 | 815 |
+| 90d | 2026-09-30 | 2 | 192 | 102 | 30 | 18 | 1249 |
+| last180d | 2026-07-02 | 4 | 275 | 110 | 57 | 24 | 2191 |
+| 360d | 2026-01-03 | 9 | 453 | 143 | 100 | 42 | 3678 |
+| last720d | 2025-01-08 | 14 | 736 | 169 | 218 | 88 | 7049 |
 
 ## Release assets
 
@@ -82,6 +82,25 @@ Lowest-scoring checks:
 | [sha256sum.txt](https://github.com/CGAL/cgal/releases/download/v6.2.1/sha256sum.txt) | 1003 B | `other` |
 | [sha512sum.txt](https://github.com/CGAL/cgal/releases/download/v6.2.1/sha512sum.txt) | 1.7 KiB | `other` |
 
+## Distribution status
+
+Reported by **192** distros on [repology.org](https://repology.org/project/cgal). **36** are ✅ on the latest upstream release, **91** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `6.2.1` | ✅ latest |
+| Debian 14 | `6.2.1` | ✅ latest |
+| Debian 13 | `6.0.1` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `6.1.1` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `5.6` | ⚠️ outdated |
+| Arch | `6.2.1` | ✅ latest |
+| Homebrew | `6.2.1` | ✅ latest |
+| Fedora rawhide | `6.3~beta1` | devel |
+| Nix unstable | `6.2.1` | ✅ latest |
+| Void | `6.2.1` | ✅ latest |
+| Alpine edge | `6.0.1` | ⚠️ outdated |
+| openSUSE Tumbleweed | `6.2.1` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for cgal lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `cgal` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -91,4 +110,4 @@ Install metadata for cgal lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T04:29:52Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T05:44:15Z._
